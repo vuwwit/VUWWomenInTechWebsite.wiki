@@ -5,3 +5,4 @@ The website currently has two branches:
 - (development) is intended for development and changes are merged into master
 
 
+![image](image.png)
