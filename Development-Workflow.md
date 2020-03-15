@@ -10,6 +10,8 @@ The website currently has two branches:
 ### Workflow
 ![image](image.png)
 
+push changes to development 
+
 ![Screen Shot 2020-03-15 at 6.00.57 PM](Screen%20Shot%202020-03-15%20at%206.00.57%20PM.png)
 
 ![Screen Shot 2020-03-15 at 6.01.30 PM](Screen%20Shot%202020-03-15%20at%206.01.30%20PM.png)
