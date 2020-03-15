@@ -1,8 +1,10 @@
 The website currently has two branches:
 
-- (master) is connected to Netlify and deployed to womenintech.nz
+- (master)
+  - Connected to Netlify and deployed to womenintech.nz
 
-- (development) is intended for development and changes are merged into master
+- (development)
+  - Intended for development and changes are merged into master
 
 
 ![image](image.png)
